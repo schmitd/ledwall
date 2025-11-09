@@ -53,6 +53,9 @@ pub struct Game<Time: GameTime = DefaultTime> {
 
     rows_to_clear: Vec<i8>,
 
+    lines_cleared: u32,
+    level: u8,
+
     /// Whether the game has ended.
     game_over: bool,
 }
@@ -80,6 +83,9 @@ impl<Time: GameTime> Game<Time> {
             hold_used: false,
 
             rows_to_clear: vec![0],
+
+            lines_cleared: 0,
+            level: 1,
 
             game_over: false,
         };
